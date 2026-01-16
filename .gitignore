@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+
+# Build outputs
+bin/
+obj/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Optional: local env files
+frontend/.env
+frontend/.env.*

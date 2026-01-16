@@ -1,0 +1,6 @@
+@BackendPruebaTecnica_HostAddress = http://localhost:5125
+
+GET {{BackendPruebaTecnica_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
